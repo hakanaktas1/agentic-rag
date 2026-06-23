@@ -1,0 +1,27 @@
+[
+  {
+    "question": "In the Transformer paper (Attention Is All You Need), how many attention heads does multi-head attention use?",
+    "expect_any": ["8", "eight"],
+    "doc": "attention_is_all_you_need"
+  },
+  {
+    "question": "In the Transformer paper, what is the model dimension d_model?",
+    "expect_any": ["512"],
+    "doc": "attention_is_all_you_need"
+  },
+  {
+    "question": "In the RAG paper (Lewis et al.), what retriever does the model use?",
+    "expect_any": ["DPR", "Dense Passage"],
+    "doc": "rag_lewis_2020"
+  },
+  {
+    "question": "What are the two RAG model variants proposed in the RAG paper?",
+    "expect_any": ["RAG-Sequence", "RAG-Token", "Sequence and"],
+    "doc": "rag_lewis_2020"
+  },
+  {
+    "question": "In the Lost in the Middle study, where in the input context does model performance degrade the most?",
+    "expect_any": ["middle"],
+    "doc": "lost_in_the_middle"
+  }
+]

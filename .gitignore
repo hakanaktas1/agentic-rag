@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Env / secrets
+.env
+*.key
+# OpenRouter/LangSmith keys live here — never commit
+config.json
+
+# Caches (oluşturulan index, render edilmiş görseller)
+.cache/
+*.faiss
+index_store/
+
+# Runtime / tooling
+.langgraph_api/
+.claude/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Ödev brief'i (repoya girmesin)
+*.pdf
+!data/*.pdf

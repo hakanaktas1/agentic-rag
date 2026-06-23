@@ -1,0 +1,20 @@
+# --- Core ---
+python-dotenv>=1.0.0      # .env'den OPENAI_API_KEY okuma
+pydantic>=2.6.0           # tipli veri modelleri (Node/Chunk) + validation
+
+# --- LLM ---
+openai>=1.30.0            # chat + embeddings + vision (tool-calling)
+tiktoken>=0.7.0           # token sayımı (chunk limit kararları)
+
+# --- PDF / preprocessing ---
+docling>=2.0.0            # ML layout analizi: sağlam hiyerarşi + tablo + figür çıkarımı
+PyMuPDF>=1.24.0           # tam sayfa görüntü render (vision LLM'e göndermek icin)
+
+# --- Retrieval ---
+qdrant-client[fastembed]>=1.12.0  # native hybrid: dense + BM25 sparse + RRF (yerel)
+bm25s>=0.2.0             # in-memory hybrid backend (testler/küçük korpus alternatifi)
+numpy>=1.26.0            # vektör işlemleri + embedding cache (.npy)
+
+# --- Dev / test ---
+pytest>=8.0.0
+Pillow>=10.0.0            # görsel destek (vision) icin image kodlama

@@ -1,0 +1,260 @@
+{
+  "id": "rag_lewis_2020::root",
+  "title": "rag_lewis_2020",
+  "level": 0,
+  "page_start": 0,
+  "page_end": 0,
+  "children": [
+    {
+      "id": "rag_lewis_2020::s1",
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "level": 1,
+      "page_start": 0,
+      "page_end": 0
+    },
+    {
+      "id": "rag_lewis_2020::s2",
+      "title": "Abstract",
+      "level": 1,
+      "page_start": 0,
+      "page_end": 0
+    },
+    {
+      "id": "rag_lewis_2020::s3",
+      "title": "1 Introduction",
+      "level": 1,
+      "page_start": 0,
+      "page_end": 1
+    },
+    {
+      "id": "rag_lewis_2020::s4",
+      "title": "2 Methods",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 2,
+      "children": [
+        {
+          "id": "rag_lewis_2020::s5",
+          "title": "2.1 Models",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "id": "rag_lewis_2020::s6",
+          "title": "2.2 Retriever: DPR",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "id": "rag_lewis_2020::s7",
+          "title": "2.3 Generator: BART",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "id": "rag_lewis_2020::s8",
+          "title": "2.4 Training",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "id": "rag_lewis_2020::s9",
+          "title": "2.5 Decoding",
+          "level": 2,
+          "page_start": 3,
+          "page_end": 3
+        }
+      ]
+    },
+    {
+      "id": "rag_lewis_2020::s10",
+      "title": "3 Experiments",
+      "level": 1,
+      "page_start": 3,
+      "page_end": 3,
+      "children": [
+        {
+          "id": "rag_lewis_2020::s11",
+          "title": "3.1 Open-domain Question Answering",
+          "level": 2,
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "id": "rag_lewis_2020::s12",
+          "title": "3.2 Abstractive Question Answering",
+          "level": 2,
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "id": "rag_lewis_2020::s13",
+          "title": "3.3 Jeopardy Question Generation",
+          "level": 2,
+          "page_start": 4,
+          "page_end": 4
+        },
+        {
+          "id": "rag_lewis_2020::s14",
+          "title": "3.4 Fact Verification",
+          "level": 2,
+          "page_start": 4,
+          "page_end": 4
+        }
+      ]
+    },
+    {
+      "id": "rag_lewis_2020::s15",
+      "title": "4 Results",
+      "level": 1,
+      "page_start": 4,
+      "page_end": 4,
+      "children": [
+        {
+          "id": "rag_lewis_2020::s16",
+          "title": "4.1 Open-domain Question Answering",
+          "level": 2,
+          "page_start": 4,
+          "page_end": 5
+        },
+        {
+          "id": "rag_lewis_2020::s17",
+          "title": "4.2 Abstractive Question Answering",
+          "level": 2,
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "id": "rag_lewis_2020::s18",
+          "title": "4.3 Jeopardy Question Generation",
+          "level": 2,
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "id": "rag_lewis_2020::s19",
+          "title": "4.4 Fact Verification",
+          "level": 2,
+          "page_start": 5,
+          "page_end": 6
+        },
+        {
+          "id": "rag_lewis_2020::s20",
+          "title": "4.5 Additional Results",
+          "level": 2,
+          "page_start": 6,
+          "page_end": 7
+        }
+      ]
+    },
+    {
+      "id": "rag_lewis_2020::s21",
+      "title": "5 Related Work",
+      "level": 1,
+      "page_start": 7,
+      "page_end": 8
+    },
+    {
+      "id": "rag_lewis_2020::s22",
+      "title": "6 Discussion",
+      "level": 1,
+      "page_start": 8,
+      "page_end": 8
+    },
+    {
+      "id": "rag_lewis_2020::s23",
+      "title": "Broader Impact",
+      "level": 1,
+      "page_start": 9,
+      "page_end": 9
+    },
+    {
+      "id": "rag_lewis_2020::s24",
+      "title": "Acknowledgments",
+      "level": 1,
+      "page_start": 9,
+      "page_end": 9
+    },
+    {
+      "id": "rag_lewis_2020::s25",
+      "title": "References",
+      "level": 1,
+      "page_start": 9,
+      "page_end": 15
+    },
+    {
+      "id": "rag_lewis_2020::s26",
+      "title": "Appendices for Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "level": 1,
+      "page_start": 16,
+      "page_end": 16
+    },
+    {
+      "id": "rag_lewis_2020::s27",
+      "title": "A Implementation Details",
+      "level": 1,
+      "page_start": 16,
+      "page_end": 16
+    },
+    {
+      "id": "rag_lewis_2020::s28",
+      "title": "B Human Evaluation",
+      "level": 1,
+      "page_start": 16,
+      "page_end": 16
+    },
+    {
+      "id": "rag_lewis_2020::s29",
+      "title": "C Training setup Details",
+      "level": 1,
+      "page_start": 16,
+      "page_end": 16
+    },
+    {
+      "id": "rag_lewis_2020::s30",
+      "title": "D Further Details on Open-Domain QA",
+      "level": 1,
+      "page_start": 17,
+      "page_end": 17
+    },
+    {
+      "id": "rag_lewis_2020::s31",
+      "title": "E Further Details on FEVER",
+      "level": 1,
+      "page_start": 17,
+      "page_end": 17
+    },
+    {
+      "id": "rag_lewis_2020::s32",
+      "title": "F Null Document Probabilities",
+      "level": 1,
+      "page_start": 17,
+      "page_end": 17
+    },
+    {
+      "id": "rag_lewis_2020::s33",
+      "title": "G Parameters",
+      "level": 1,
+      "page_start": 17,
+      "page_end": 18
+    },
+    {
+      "id": "rag_lewis_2020::s34",
+      "title": "H Retrieval Collapse",
+      "level": 1,
+      "page_start": 18,
+      "page_end": 18
+    },
+    {
+      "id": "rag_lewis_2020::s35",
+      "title": "I Number of instances per dataset",
+      "level": 1,
+      "page_start": 18,
+      "page_end": 18
+    }
+  ]
+}
