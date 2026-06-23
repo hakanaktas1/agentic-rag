@@ -1,11 +1,12 @@
 # Agentic Bilgi Çıkarımı Sistemi
 
-Çok-modlu, uzun bağlamlı belgeler (PDF / akademik makale / rapor) üzerinde **araç
-çağıran (tool-calling) bir ajan** ile soru-cevap yapan bir sistem. İnsan belge okuma
-pratiğini taklit eder: önce yapıya bakar → ilgili bölümü getirir → görseli inceler →
-cevabı kaynağa karşı doğrular.
+Uzun ve çok-modlu belgeler (PDF makaleler, raporlar) üzerinde soru-cevap yapan,
+araç çağıran (tool-calling) bir ajan. Yaklaşım, bir insanın belge okuma refleksini
+taklit ediyor: önce belgenin yapısına bakar, ilgili bölümü çeker, gerektiğinde
+görseli inceler ve verdiği cevabı kaynağa karşı doğrular.
 
-Mimari kararların tam gerekçesi için bkz. **[DESIGN.md](DESIGN.md)**.
+Mimari kararların arkasındaki gerekçeleri **[DESIGN.md](DESIGN.md)** içinde
+ayrıntılı olarak ele aldım.
 
 
 
@@ -13,10 +14,13 @@ Mimari kararların tam gerekçesi için bkz. **[DESIGN.md](DESIGN.md)**.
 ![Genel Mimari](img/general_architecture.jpg)
 
 
-- **Parent-child:** küçük chunk'ta arar, tam bölümü LLM'e verir (token tavanlı).
-- **Native hybrid:** Qdrant tek DB'de dense + sparse + RRF füzyonu (yerel, bulutsuz).
-- **Güvenlik:** ModelCallLimit (kaçak döngü koruması) + References atlama.
-- **Gözlemlenebilirlik:** LangSmith tracing + LangGraph Studio.
+- **Parent-child:** Arama küçük chunk üzerinde yapılır, LLM'e ise bölümün tamamı
+  verilir (token tavanına tabi).
+- **Native hybrid:** Dense + sparse aramayı ve RRF füzyonunu tek bir Qdrant
+  örneği üstlenir — yerel, buluta bağımlılık yok.
+- **Güvenlik:** Kaçak döngülere karşı ModelCallLimit ve References bölümünün
+  atlanması.
+- **Gözlemlenebilirlik:** LangSmith tracing ve LangGraph Studio.
 
 ## Teknoloji
 
@@ -30,7 +34,7 @@ Mimari kararların tam gerekçesi için bkz. **[DESIGN.md](DESIGN.md)**.
 
 ## Kurulum
 
-**Gereksinimler:** Python 3.10+, [Ollama](https://ollama.com) (yerel embedding için).
+**Gereksinimler:** Python 3.10+ ve yerel embedding için Ollama
 
 ```bash
 # 1) Python bağımlılıkları
@@ -74,14 +78,14 @@ python -m langgraph_cli dev
 python scripts/inspect_preprocessing.py data/rag_lewis_2020.pdf
 ```
 
-> **Not:** Yerel Qdrant aynı anda **tek erişim** ister — Studio çalışırken CLI/eval
-> çalıştırmayın (kilit çakışır)
+> **Not:** Yerel Qdrant aynı anda yalnızca tek erişime izin verir. Studio açıkken
+> CLI veya eval çalıştırmayın; dosya kilidi çakışır. İkisini ayrı zamanlarda
 > çalıştırın.
 
 ## Demo
 
-Üç örnek soru-cevap. Her biri için cevap çıktısı, LangSmith trace ağacı ve ajan
-araç kullanımı.
+Üç örnek soru-cevap. Her biri için cevap çıktısı, LangSmith trace ağacı ve ajanın
+araç kullanımı aşağıda.
 
 ### Demo 1 — "MPT-30B Instruct modeli bilimsel çalışmalarda nasıl kullanılmıştır?"
 
